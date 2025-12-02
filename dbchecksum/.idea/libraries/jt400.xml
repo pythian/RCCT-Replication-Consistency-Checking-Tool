@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="jt400">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/jt400.jar!/" />
+      <root url="jar:///opt/oracle/instcli/ojdbc8.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

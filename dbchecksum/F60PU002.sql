@@ -1,0 +1,15 @@
+select
+  trim(TRAILING FROM PSMCU),
+  trim(TRAILING FROM PSLITM),
+  PSITM,
+  trim(TRAILING FROM PS_1EDCFLAG),
+  PSTRDJ,
+  PSAMRT,
+  trim(TRAILING FROM PSPID),
+  trim(TRAILING FROM PSUSER),
+  trim(TRAILING FROM PSJOBN),
+  PSUPMJ,
+  PSTDAY,
+  rowidtochar(rowid)
+from PDSEADTATMP.F60PU002
+where rownum<11

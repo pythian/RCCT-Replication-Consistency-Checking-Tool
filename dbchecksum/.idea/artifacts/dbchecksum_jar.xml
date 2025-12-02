@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="dbchecksum:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/dbchecksum_jar</output-path>
+    <root id="archive" name="dbchecksum.jar">
+      <element id="module-output" name="dbchecksum" />
+      <element id="extracted-dir" path="/opt/oracle/instcli/ojdbc8.jar" path-in-jar="/" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/jt400.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
